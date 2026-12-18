@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "FRL Discrete Gestures: Hand Gesture Recognition from Surface Electromyography",
-  "description": "This dataset comprises wrist-based surface electromyography (sEMG) recordings from 100 participants performing nine discrete hand gestures (four thumb swipes, four finger-to-thumb pinches, and one thumb tap) for gesture-based human-computer interaction. Recorded at 2000 Hz using a 16-channel dry electrode wristband, the dataset enables development and evaluation of generic machine learning models for real-time gesture classification without user calibration. The data supports research in neuromotor interfaces for AR/VR applications, accessibility, and alternative input modalities.",
-  "methods_description": "Participants wore a single-wristband sEMG research device (16 channels, 2000 Hz sampling rate, 12-bit resolution, ±6.6 mV dynamic range, 20-850 Hz bandwidth) on the dominant wrist. Gestures were prompted via visual cues in randomized order with variable inter-gesture intervals. Each session included multiple repetitions of the nine gesture types across 16 recording stages, yielding approximately 1900 total prompted gestures. Signal preprocessing included 40 Hz high-pass filtering and clock drift correction.",
+  "description": "This dataset contains wrist-based surface electromyography (sEMG) recordings from 100 participants performing nine prompted discrete hand gestures (thumb swipes, finger-to-thumb pinches, and a thumb tap). Signals were recorded at 2000 Hz from 16 dry differential electrode channels on the dominant wrist. The data support research on generic, calibration-free gesture decoding for human-computer interaction in AR/VR, mobile and accessibility applications. It has been converted to BIDS format with channel, electrode and event annotations.",
+  "methods_description": "Participants wore a 16-channel dry-electrode sEMG research wristband (2000 Hz, 12-bit, 20-850 Hz bandwidth, Bluetooth) on the dominant wrist. A scrolling gesture prompter cued nine gestures in randomized order with randomized inter-gesture intervals, with multiple repetitions per gesture across 16 recording stages per session. Data were high-pass filtered at 40 Hz, corrected for clock drift and resampled where sampling was irregular.",
   "license": "CC-BY-NC 4.0",
   "authors": {
     "Patrick Kaifosh": {},
@@ -17,37 +17,29 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004576"
     },
     {
-      "term": "gesture recognition"
+      "term": "sEMG"
+    },
+    {
+      "term": "hand gesture recognition"
+    },
+    {
+      "term": "neuromotor interface"
     },
     {
       "term": "human-computer interaction"
     },
     {
-      "term": "machine learning"
-    },
-    {
-      "term": "motor control"
-    },
-    {
-      "term": "wearable sensors"
-    },
-    {
-      "term": "real-time classification"
+      "term": "wrist"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "10.1038/s41586-025-09255-w",
       "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm000105",
-      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=nm000105",
+      "identifier": "https://github.com/nemarDatasets/nm000105",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -57,9 +49,9 @@
       "relation_type": "IsIdenticalTo"
     },
     {
-      "identifier": "10.82901/nemar.nm000105",
-      "identifier_type": "DOI",
-      "relation_type": "IsVersionOf"
+      "identifier": "https://nemar.org/dataset/nm000105",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -71,5 +63,16 @@
   "modalities": [
     "emg"
   ],
-  "source_hash": "765b53c836ebd1dc397c3bc8a947a223469870b3ce5ec6ae1ec0824fe049fead"
+  "sizes": [
+    "34.31 GB (201 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".gitattributes",
+    ".json",
+    ".md",
+    ".tsv",
+    ".yml"
+  ],
+  "source_hash": "cfe6462eed104401a767938104519692cb77147f0716b951019ef8fc5655b548"
 }
