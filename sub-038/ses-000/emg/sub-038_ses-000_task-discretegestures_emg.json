@@ -23,7 +23,6 @@
   "SoftwareVersions": "n/a",
   "RecordingType": "continuous",
   "RecordingDuration": 2021.764,
-  "EpochLength": "n/a",
   "TaskName": "discretegestures",
   "EMGReference": "common",
   "SamplingFrequency": 2000,
