@@ -9,12 +9,16 @@
   ],
   "Acknowledgements": "Data collected by Meta Reality Labs. BIDS conversion was done at SCCN, INC, UCSD.",
   "HowToAcknowledge": "Please cite: Kaifosh, P., Reardon, T.R., & CTRL-labs at Reality Labs. (2025). A generic non-invasive neuromotor interface for human-computer interaction. Nature, 645(8081), 702-711. https://doi.org/10.1038/s41586-025-09255-w",
-  "Funding": "Meta Reality Labs",
+  "Funding": [
+    "Meta Reality Labs"
+  ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1038/s41586-025-09255-w"
   ],
   "DatasetDOI": "10.82901/nemar.nm000105",
-  "EthicsApprovals": "Approved by independent external Institutional Review Board (IRB). Participation was voluntary, participants provided informed consent, and data have been de-identified.",
+  "EthicsApprovals": [
+    "Approved by independent external Institutional Review Board (IRB). Participation was voluntary, participants provided informed consent, and data have been de-identified."
+  ],
   "GeneratedBy": [
     {
       "Name": "EEG-BIDS",
@@ -22,5 +26,5 @@
       "Description": "BIDS conversion tool"
     }
   ],
-  "Version": "2.0.0"
+  "Version": "2.0.1"
 }
