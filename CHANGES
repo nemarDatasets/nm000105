@@ -1,0 +1,5 @@
+2.0.1 2026-12-18
+  - Fixed BIDS validation errors: removed the placeholder EpochLength "n/a" from 100 EMG sidecars, made Funding and EthicsApprovals lists in dataset_description.json, and restored the arrow in the coordinate system description.
+
+2.0.0
+  - Published version.
